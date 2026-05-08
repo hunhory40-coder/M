@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>វិញ្ញាសាតេស្តភាសាអង់គ្លេសថ្នាក់ទី១០</title>
+    <style>
+        body {
+            font-family: 'Khmer OS Battambang', Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .instructions {
+            background-color: #e8f4f8;
+            padding: 15px;
+            border-left: 5px solid #3498db;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .question-block {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        .question-text {
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        .options label {
+            display: block;
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+        .skip-option {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.2em;
+            font-family: 'Khmer OS Battambang', Arial, sans-serif;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #2ecc71;
+        }
+        #result {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fdfefe;
+            border: 2px solid #27ae60;
+            border-radius: 8px;
+            display: none;
+        }
+        .score-highlight {
+            font-size: 1.5em;
+            color: #e74c3c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>វិញ្ញាសាតេស្តភាសាអង់គ្លេសថ្នាក់ទី១០</h1>
+    
+    <div class="instructions">
+        <strong>ការណែនាំ (Instructions):</strong>
+        <ul>
+            <li>ចំនួនសំណួរ៖ ១០ សំណួរ (ពិន្ទុសរុប៖ ២០ពិន្ទុ)</li>
+            <li>បើឆ្លើយ <strong>ត្រូវ</strong> ទទួលបាន <strong>២ ពិន្ទុ</strong> ក្នុងមួយសំណួរ</li>
+            <li>បើឆ្លើយ <strong>ខុស</strong> នឹងត្រូវ <strong>ដក ១ ពិន្ទុ</strong> ក្នុងមួយសំណួរ</li>
+            <li>សិស្សអាច <strong>រំលង</strong> សំណួរបាន (មិនបានពិន្ទុ និងមិនដកពិន្ទុ) ដោយជ្រើសរើសយកពាក្យ "រំលងសំណួរនេះ" ឬមិនបាច់ជ្រើសរើសចម្លើយ។</li>
+        </ul>
+    </div>
+
+    <form id="quizForm">
+        <!-- Question 1 -->
+        <div class="question-block">
+            <div class="question-text">1. I _____ to Siem Reap to visit Angkor Wat last year.</div>
+            <div class="options">
+                <label><input type="radio" name="q1" value="A"> A. go</label>
+                <label><input type="radio" name="q1" value="B"> B. went</label>
+                <label><input type="radio" name="q1" value="C"> C. have gone</label>
+                <label><input type="radio" name="q1" value="D"> D. going</label>
+                <label class="skip-option"><input type="radio" name="q1" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question-block">
+            <div class="question-text">2. If it rains tomorrow, we _____ at home.</div>
+            <div class="options">
+                <label><input type="radio" name="q2" value="A"> A. will stay</label>
+                <label><input type="radio" name="q2" value="B"> B. stayed</label>
+                <label><input type="radio" name="q2" value="C"> C. stay</label>
+                <label><input type="radio" name="q2" value="D"> D. would stay</label>
+                <label class="skip-option"><input type="radio" name="q2" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question-block">
+            <div class="question-text">3. Angkor Wat _____ by King Suryavarman II in the 12th century.</div>
+            <div class="options">
+                <label><input type="radio" name="q3" value="A"> A. builds</label>
+                <label><input type="radio" name="q3" value="B"> B. built</label>
+                <label><input type="radio" name="q3" value="C"> C. was built</label>
+                <label><input type="radio" name="q3" value="D"> D. is built</label>
+                <label class="skip-option"><input type="radio" name="q3" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question-block">
+            <div class="question-text">4. Phnom Penh is the _____ city of Cambodia.</div>
+            <div class="options">
+                <label><input type="radio" name="q4" value="A"> A. village</label>
+                <label><input type="radio" name="q4" value="B"> B. capital</label>
+                <label><input type="radio" name="q4" value="C"> C. country</label>
+                <label><input type="radio" name="q4" value="D"> D. province</label>
+                <label class="skip-option"><input type="radio" name="q4" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question-block">
+            <div class="question-text">5. My sister is very good _____ speaking English.</div>
+            <div class="options">
+                <label><input type="radio" name="q5" value="A"> A. in</label>
+                <label><input type="radio" name="q5" value="B"> B. on</label>
+                <label><input type="radio" name="q5" value="C"> C. at</label>
+                <label><input type="radio" name="q5" value="D"> D. for</label>
+                <label class="skip-option"><input type="radio" name="q5" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question-block">
+            <div class="question-text">6. This book is _____ than the one I read yesterday.</div>
+            <div class="options">
+                <label><input type="radio" name="q6" value="A"> A. interesting</label>
+                <label><input type="radio" name="q6" value="B"> B. most interesting</label>
+                <label><input type="radio" name="q6" value="C"> C. more interesting</label>
+                <label><input type="radio" name="q6" value="D"> D. as interesting</label>
+                <label class="skip-option"><input type="radio" name="q6" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question-block">
+            <div class="question-text">7. I enjoy _____ traditional Khmer music.</div>
+            <div class="options">
+                <label><input type="radio" name="q7" value="A"> A. listen to</label>
+                <label><input type="radio" name="q7" value="B"> B. listening to</label>
+                <label><input type="radio" name="q7" value="C"> C. to listen</label>
+                <label><input type="radio" name="q7" value="D"> D. listened</label>
+                <label class="skip-option"><input type="radio" name="q7" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question-block">
+            <div class="question-text">8. A person who treats sick animals is called a _____.</div>
+            <div class="options">
+                <label><input type="radio" name="q8" value="A"> A. doctor</label>
+                <label><input type="radio" name="q8" value="B"> B. dentist</label>
+                <label><input type="radio" name="q8" value="C"> C. farmer</label>
+                <label><input type="radio" name="q8" value="D"> D. vet</label>
+                <label class="skip-option"><input type="radio" name="q8" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="question-block">
+            <div class="question-text">9. You are a student at this high school, _____?</div>
+            <div class="options">
+                <label><input type="radio" name="q9" value="A"> A. are you</label>
+                <label><input type="radio" name="q9" value="B"> B. aren't you</label>
+                <label><input type="radio" name="q9" value="C"> C. do you</label>
+                <label><input type="radio" name="q9" value="D"> D. don't you</label>
+                <label class="skip-option"><input type="radio" name="q9" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="question-block">
+            <div class="question-text">10. She _____ her homework yet.</div>
+            <div class="options">
+                <label><input type="radio" name="q10" value="A"> A. hasn't finished</label>
+                <label><input type="radio" name="q10" value="B"> B. didn't finished</label>
+                <label><input type="radio" name="q10" value="C"> C. doesn't finish</label>
+                <label><input type="radio" name="q10" value="D"> D. isn't finishing</label>
+                <label class="skip-option"><input type="radio" name="q10" value="skip"> រំលងសំណួរនេះ (Skip)</label>
+            </div>
+        </div>
+
+        <button type="button" onclick="calculateScore()">បញ្ជូនចម្លើយ (Submit Answers)</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script>
+    function calculateScore() {
+        // ចម្លើយដែលត្រឹមត្រូវ
+        const correctAnswers = {
+            q1: 'B', // went
+            q2: 'A', // will stay
+            q3: 'C', // was built
+            q4: 'B', // capital
+            q5: 'C', // at
+            q6: 'C', // more interesting
+            q7: 'B', // listening to
+            q8: 'D', // vet
+            q9: 'B', // aren't you
+            q10: 'A' // hasn't finished
+        };
+
+        let totalScore = 0;
+        let correctCount = 0;
+        let wrongCount = 0;
+        let skippedCount = 0;
+
+        // ពិនិត្យសំណួរទាំង១០
+        for (let i = 1; i <= 10; i++) {
+            const questionName = 'q' + i;
+            const selectedOption = document.querySelector(`input[name="${questionName}"]:checked`);
+
+            if (selectedOption && selectedOption.value !== 'skip') {
+                if (selectedOption.value === correctAnswers[questionName]) {
+                    totalScore += 2; // ត្រូវ +២
+                    correctCount++;
+                } else {
+                    totalScore -= 1; // ខុស -១
+                    wrongCount++;
+                }
+            } else {
+                // មិនបានជ្រើសរើស ឬ ជ្រើសរើសយកពាក្យ "រំលង"
+                skippedCount++;
+            }
+        }
+
+        // បង្ហាញលទ្ធផល
+        const resultDiv = document.getElementById('result');
+        resultDiv.style.display = 'block';
+        resultDiv.innerHTML = `
+            <h2>លទ្ធផលរបស់អ្នក (Your Result)</h2>
+            <p>ពិន្ទុសរុប (Total Score): <span class="score-highlight">${totalScore} / 20</span></p>
+            <hr>
+            <p>✅ ឆ្លើយត្រូវ (Correct): <strong>${correctCount}</strong> សំណួរ (ទទួលបាន ${correctCount * 2} ពិន្ទុ)</p>
+            <p>❌ ឆ្លើយខុស (Incorrect): <strong>${wrongCount}</strong> សំណួរ (ដក ${wrongCount} ពិន្ទុ)</p>
+            <p>⏭️ រំលង (Skipped): <strong>${skippedCount}</strong> សំណួរ (មិនបាន និងមិនដកពិន្ទុ)</p>
+        `;
+        
+        // Scroll ទៅមើលលទ្ធផលខាងក្រោម
+        resultDiv.scrollIntoView({ behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
